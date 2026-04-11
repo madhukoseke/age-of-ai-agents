@@ -1,0 +1,2 @@
+# Local development and CI: install the package with dev extras (pytest, ruff).
+-e .[dev]

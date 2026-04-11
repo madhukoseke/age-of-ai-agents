@@ -1,0 +1,11 @@
+.venv
+venv
+.env
+.git
+.github
+.adk
+__pycache__
+*.pyc
+.pytest_cache
+*.log
+tests

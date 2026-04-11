@@ -1,0 +1,18 @@
+[
+  {
+    "name": "research_one_turn",
+    "data": [
+      {
+        "query": "Research in one sentence what the Age of Empires game is.",
+        "expected_tool_use": [],
+        "expected_intermediate_agent_responses": [],
+        "reference": "Age of Empires is a real-time strategy game where players build civilizations, gather resources, and command military units."
+      }
+    ],
+    "initial_session": {
+      "state": {},
+      "app_name": "age_of_ai_agents",
+      "user_id": "user"
+    }
+  }
+]
